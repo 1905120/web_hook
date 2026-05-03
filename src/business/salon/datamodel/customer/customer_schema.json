@@ -1,0 +1,64 @@
+{
+  "customer": {
+    "customer_id": {
+      "type": "string",
+      "description": "Unique customer identifier (format: SLN01_<phone>)",
+      "required": false,
+      "example": "SLN01_919876543210"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Customer phone number with country code",
+      "required": true,
+      "example": "+919876543210"
+    },
+    "name": {
+      "type": "string",
+      "description": "Customer full name",
+      "required": false,
+      "example": "Ravi"
+    },
+    "location": {
+      "type": "object",
+      "description": "Customer location details",
+      "required": false,
+      "properties": {
+        "city": {
+          "type": "string",
+          "description": "City name",
+          "required": false,
+          "example": "Chennai"
+        },
+        "area": {
+          "type": "string",
+          "description": "Area or locality name",
+          "required": false,
+          "example": "Madipakkam"
+        },
+        "last_updated": {
+          "type": "string",
+          "description": "ISO format timestamp of last location update",
+          "required": false,
+          "example": "2024-04-19T10:30:00Z"
+        }
+      }
+    },
+    "preferred_branch": {
+      "type": "string",
+      "description": "Preferred salon branch ID",
+      "required": false,
+      "example": "BR001"
+    },
+    "business": {
+      "type": "string",
+      "description": "Business type or category",
+      "required": true,
+      "example": "salon"
+    },
+    "service_type": {
+      "type": "string",
+      "description": "service type or category",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,3 @@
+"""
+Salon data models module
+"""

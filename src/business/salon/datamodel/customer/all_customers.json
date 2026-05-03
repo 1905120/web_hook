@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "file_name": {
+        "type": "string",
+        "description": "Name of the customer data file"
+      },
+      "file_path": {
+        "type": "string",
+        "description": "Full or relative path to the file"
+      }
+    },
+    "required": ["file_name", "file_path"]
+  }
+}

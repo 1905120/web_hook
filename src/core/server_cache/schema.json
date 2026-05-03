@@ -1,0 +1,76 @@
+{
+  "cache": {
+    "basic-log": {
+      "type": "object",
+      "description": "Logger instance for application logging",
+      "required": true
+    },
+    "system-config": {
+      "type": "object",
+      "description": "System and server configuration",
+      "required": true,
+      "properties": {
+        "server-ip": {
+          "type": "string",
+          "description": "Server IP address",
+          "default": "127.0.0.1"
+        },
+        "server-port": {
+          "type": "integer",
+          "description": "Server port number",
+          "default": 8000
+        },
+        "server-reload": {
+          "type": "boolean",
+          "description": "Enable auto-reload on file changes",
+          "default": true
+        },
+        "server-workers": {
+          "type": "integer",
+          "description": "Number of worker processes",
+          "default": 4
+        }
+      }
+    },
+    "variables": {
+      "type": "object",
+      "description": "User-defined variables from variables.xml",
+      "default": {},
+      "required": false
+    },
+    "process-session": {
+      "type": "object",
+      "description": "Process session mapping: session_id -> cache_key -> {function_name, result_type, result}",
+      "default": {},
+      "required": false,
+      "structure": {
+        "session_id": {
+          "type": "object",
+          "description": "Session container",
+          "properties": {
+            "cache_key": {
+              "type": "object",
+              "description": "Cache key with process metadata",
+              "properties": {
+                "function": {
+                  "type": "string",
+                  "description": "Function name that was executed"
+                },
+                "result_type": {
+                  "type": "string",
+                  "description": "Type of result: 'path' for file path or 'direct' for direct result",
+                  "enum": ["path", "direct"]
+                },
+                "result": {
+                  "type": "mixed",
+                  "description": "Result data - empty string if result_type is 'path', contains data if result_type is 'direct'"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+

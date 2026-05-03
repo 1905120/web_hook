@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mandatory>
+  <cache_lock>
+    <set>false</set>
+    <timeout>60</timeout>
+  </cache_lock>
+  <process_lock>
+    <set>true</set>
+    <timeout>60</timeout>
+  </process_lock>
+  <cache_queue>
+    <timeout>60</timeout>
+  </cache_queue>
+  <process_queue>
+    <timeout>60</timeout>
+  </process_queue>
+</mandatory>

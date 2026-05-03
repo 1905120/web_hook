@@ -1,0 +1,20 @@
+[2026-04-20 03:48:05] [INFO] [core] File logging initialized | log_file=logs\server_20260420_034805.log
+[2026-04-20 03:48:05] [INFO] [core] Starting server initialization sequence
+[2026-04-20 03:48:05] [INFO] [core] Cache initialized with schema defaults
+[2026-04-20 03:48:05] [INFO] [core] Initializing directories
+[2026-04-20 03:48:05] [INFO] [core] Starting directory initialization
+[2026-04-20 03:48:05] [DEBUG] [core] Directory created: temp
+[2026-04-20 03:48:05] [DEBUG] [core] Directory created: logs
+[2026-04-20 03:48:05] [INFO] [core] Directory initialization complete | created=2 | failed=0
+[2026-04-20 03:48:05] [INFO] [core] Directories initialized | created=2
+[2026-04-20 03:48:05] [INFO] [core] Loading server configuration
+[2026-04-20 03:48:05] [INFO] [core] Server configuration loaded and cached | ip=127.0.0.1 | port=8000 | reload=False | workers=2
+[2026-04-20 03:48:05] [INFO] [core] Retrieving server configuration from cache
+[2026-04-20 03:48:05] [INFO] [core] Starting FastAPI server | host=127.0.0.1 | port=8000 | reload=False | workers=2
+[2026-04-20 03:48:05] [INFO] [core] Initializing workers in parallel threads
+[2026-04-20 03:48:05] [INFO] [core] Worker loop started | worker_id=worker_1
+[2026-04-20 03:48:05] [INFO] [core] Worker thread started | worker_id=worker_1
+[2026-04-20 03:48:05] [INFO] [core] Worker loop started | worker_id=worker_2
+[2026-04-20 03:48:05] [INFO] [core] Worker thread started | worker_id=worker_2
+[2026-04-20 03:48:05] [INFO] [core] All 2 worker threads initialized and running
+[2026-04-20 03:48:05] [INFO] [core] Starting server with Waitress
